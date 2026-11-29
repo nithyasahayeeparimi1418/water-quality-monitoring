@@ -6,11 +6,10 @@ import os
 
 st.set_page_config(
     page_title="Water Quality Dashboard",
-    page_icon="💧",
     layout="wide"
 )
 
-st.title("💧 Water Quality Monitoring Dashboard")
+st.title(" Water Quality Monitoring Dashboard")
 st.write("Analyze water quality and predict water potability.")
 
 if not os.path.exists("knn_model.pkl") or not os.path.exists("logistic_model.pkl"):
