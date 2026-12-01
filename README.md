@@ -45,4 +45,5 @@ This project demonstrates the use of machine learning techniques to predict wate
 
 7.Streamlit Dashboard
 The water potability prediction dashboard is developed using Streamlit.
+
 Live Dashboard:water-quality-monitoring-683xmjtfgktkijnvhdpfoa.streamlit.app
