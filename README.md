@@ -8,9 +8,9 @@ The project aims to handle missing values, analyze water quality distributions, 
  3. Dataset Source
 Dataset: Water Potability Dataset
 
-Source: 
+Source: https://www.kaggle.com/datasets/adityakaidwal/water-potability
 
-## 4. Technologies Used
+ 4. Technologies Used
 - Python
 - Pandas
 - NumPy
@@ -22,14 +22,14 @@ Source:
 - Streamlit
 - Git and GitHub
 
-## 5. Key Findings
+5. Key Findings
 - Missing values were handled using median imputation.
 - Statistical analysis was performed using t-tests.
 - KNN and Logistic Regression models were trained and evaluated.
 - KNN achieved higher accuracy in our model comparison.
 - A Streamlit dashboard was developed for water quality prediction and visualization.
 
-## 6. How to Run the Dashboard
+ 6. How to Run the Dashboard
 Install the required libraries:
 
 ```bash
@@ -41,4 +41,3 @@ Run the Streamlit application:
 ```bash
 streamlit run app.py
 ```
-A Data Science project for Water Quality Monitoring and Potability Prediction using statistical analysis, data preprocessing, KNN, Logistic regression and Streamlit dashboard visualization.
