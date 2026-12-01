@@ -36,10 +36,9 @@ Install the required libraries:
 pip install -r requirements.txt
 ```
 
-This project demonstrates the use of machine learning techniques to predict water potability and provides an interactive Streamlit dashboard for water quality analysis.
-
 Run the Streamlit application:
 
 ```bash
 streamlit run app.py
 ```
+This project demonstrates the use of machine learning techniques to predict water potability and provides an interactive Streamlit dashboard for water quality analysis.
