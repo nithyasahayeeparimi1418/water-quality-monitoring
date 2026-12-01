@@ -42,3 +42,7 @@ Run the Streamlit application:
 streamlit run app.py
 ```
 This project demonstrates the use of machine learning techniques to predict water potability and provides an interactive Streamlit dashboard for water quality analysis.
+
+7.Streamlit Dashboard
+The water potability prediction dashboard is developed using Streanlit
+Live Dashboard:water-quality-monitoring-683xmjtfgktkijnvhdpfoa
